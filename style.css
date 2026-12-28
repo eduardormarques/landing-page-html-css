@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.6; }
+.topo { background: #111827; color: #fff; padding: 16px 24px; }
+.topo nav { display: flex; justify-content: space-between; align-items: center; max-width: 960px; margin: 0 auto; }
+.topo ul { display: flex; gap: 20px; list-style: none; }
+.topo a { color: #fff; text-decoration: none; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+section { margin-bottom: 40px; }
+.capa { text-align: center; padding: 48px 16px; }
+.capa h1 { font-size: 2.2rem; margin-bottom: 12px; }
+.botao { display: inline-block; margin-top: 20px; background: #2563eb; color: #fff;
+         padding: 12px 24px; border-radius: 8px; text-decoration: none; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.cards article { border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; }
+footer { text-align: center; padding: 24px; color: #6b7280; }
+
+@media (max-width: 640px) {
+  .topo nav { flex-direction: column; gap: 10px; }
+  .capa h1 { font-size: 1.6rem; }
+  .cards { grid-template-columns: 1fr; }
+}
